@@ -1,0 +1,7 @@
+{
+  "name": "plx-builder",
+  "type": "module",
+  "bin": {
+    "plx": "./src/cli.js"
+  }
+}
